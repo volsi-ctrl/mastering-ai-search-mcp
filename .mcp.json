@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mastering-ai-search-book": {
+      "type": "http",
+      "url": "https://book-api.victoriaolsina.com/mcp"
+    }
+  }
+}
