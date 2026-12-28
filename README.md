@@ -1,5 +1,8 @@
 # Mastering AI Search by Victoria Olsina
 
+<a href="https://trustedmcp.io/l/zcszr6senrp0yio4khed" rel="nofollow"><img src="https://trustedmcp.io/badge/s/zcszr6senrp0yio4khed.svg" alt="Featured on TrustedMCP" height="80"></a>
+
+
 Assess your website’s AI search visibility using the framework developed by GEO expert Victoria Olsina.
 
 This free, read-only MCP server lets your AI assistant search [Mastering AI Search for Crypto & Web3 Brands](https://victoriaolsina.com/mastering-ai-search-for-web3/) and cite relevant passages. Paste your homepage copy into your assistant to compare it with the book’s recommendations. The companion cannot crawl a URL, measure live rankings or change your website.
