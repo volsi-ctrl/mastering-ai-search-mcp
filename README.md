@@ -11,7 +11,7 @@ This free, read-only MCP server lets your AI assistant search [Mastering AI Sear
 
 1. Open **Your plugins**, select **Add** and choose **Add custom connector**.
 2. Enter `https://book-api.victoriaolsina.com/mcp` and select **Continue**.
-3. Name the connector **Mastering AI Search by Victoria Olsina**. Choose **OAuth**, then **Your own OAuth client**. Copy the public Claude client ID from the [connection guide](https://book-api.victoriaolsina.com/connect.html). Leave the client secret blank.
+3. Name the connector **Mastering AI Search by Victoria Olsina**. Choose **OAuth**, then **Your own OAuth client**. Copy the public Claude client ID from the [connection guide](https://victoriaolsina.com/mcp-ai-search/). Leave the client secret blank.
 4. Add the connector, sign in or register with a verified email address and approve read-only access.
 5. Ask “List the book sections and cite the section most relevant to technical search foundations.”
 
@@ -49,4 +49,4 @@ This repository contains setup instructions and example client configuration for
 
 Official MCP Registry identifier: io.github.volsi-ctrl/mastering-ai-search-book
 
-[Connection guide](https://book-api.victoriaolsina.com/connect.html) · [Victoria Olsina](https://victoriaolsina.com/) · [Privacy policy](https://victoriaolsina.com/privacy-policy/)
+[Connection guide](https://victoriaolsina.com/mcp-ai-search/) · [Victoria Olsina](https://victoriaolsina.com/) · [Privacy policy](https://victoriaolsina.com/privacy-policy/)
